@@ -11,7 +11,6 @@ export interface ExpedientData {
   direccion: string;
   municipio: string;
   provincia: string;
-  observaciones: string;
 }
 
 export async function generateExpedient(data: ExpedientData) {
@@ -33,7 +32,6 @@ export async function generateExpedient(data: ExpedientData) {
     "{{direccion}}": data.direccion,
     "{{municipio}}": data.municipio,
     "{{provincia}}": data.provincia,
-    "{{observaciones}}": data.observaciones,
   });
 
   return {

@@ -48,11 +48,6 @@ export function parseExpedientMessage(
     /^Provincia:\s*(.*)$/im,
   );
 
-  const observaciones = extractValue(
-    message,
-    /^Observaciones:\s*(.*)$/im,
-  );
-
   return {
     contrato,
     modelo,
@@ -63,7 +58,6 @@ export function parseExpedientMessage(
     direccion,
     municipio,
     provincia,
-    observaciones,
   };
 }
 
